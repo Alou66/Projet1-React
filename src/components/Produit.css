@@ -1,0 +1,11 @@
+.Produit{
+    height: 50px;
+    width: 1100px;
+    border: 1px solid white;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center; 
+    color: white;
+
+
+}
