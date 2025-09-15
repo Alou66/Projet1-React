@@ -11,7 +11,6 @@ function App() {
       <Produit/>
       <Accessoire/>
       <Prix/>
-
       </div> 
    </>
 
